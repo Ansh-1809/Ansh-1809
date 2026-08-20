@@ -4,9 +4,8 @@
 
 ### 🤖 Robotics & AI Student | 🐍 Python Developer | 💻 AI/ML Enthusiast
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://leetcode.com/u/Anshkatoch/)
+[![GitHub](https://github.com/Ansh-1809)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&color=blueviolet\&style=for-the-badge)
 
@@ -74,7 +73,7 @@ ansh = {
 * 🖥️ Built with **Tkinter** for the desktop GUI
 * 🛠️ `Python` `Tkinter` `Transformers` `pyttsx3` `SpeechRecognition` `FPDF`
 
-🔗 **Repository:** [View Project](YOUR_PROJECT_REPOSITORY_URL)
+🔗 **Repository:** [View Project](https://github.com/Ansh-1809/Major-Project)
 
 ---
 
@@ -90,7 +89,7 @@ ansh = {
 * 🖥️ Built with **Tkinter GUI**
 * 🛠️ `Python` `Tkinter` `Matplotlib` `File I/O`
 
-🔗 **Repository:** [View Project](YOUR_PROJECT_REPOSITORY_URL)
+🔗 **Repository:** [View Project](https://github.com/Ansh-1809/Expense-Tracker-Project)
 
 ---
 
@@ -134,7 +133,6 @@ Explored:
 * Power BI — OfficeMaster
 * Accenture — AI Fundamentals
 * NASSCOM — Chatbot / Smart Assistant Development
-* CompTIA Data++ — CGC Jhanjeri
 
 ---
 
